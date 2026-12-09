@@ -162,11 +162,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 125**
+**Total Solved: 126**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 33 |
+| Array | 34 |
 | String | 14 |
 | Linked-List | 3 |
 | Hash-Table | 1 |
@@ -213,6 +213,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220733%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Flood Fill](https://leetcode.com/problems/flood-fill/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220198%22%2C%22topic%22%3A%22Array%22%7D -->
+- [House Robber](https://leetcode.com/problems/house-robber/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221365%22%2C%22topic%22%3A%22Array%22%7D -->
 - [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/)
