@@ -1,0 +1,45 @@
+from collections import deque
+
+class Solution:
+    def bfs(self, i, j, vis, grid):
+        row = len(grid)
+        col = len(grid[0])
+
+        q = deque()
+        q.append((i, j, 1))
+        vis[i][j] = 1
+
+        directions = [
+            (-1, -1), (-1, 0), (-1, 1),
+            (0, -1),           (0, 1),
+            (1, -1),  (1, 0),  (1, 1)
+        ]
+
+        while q:
+            i, j, dist = q.popleft()
+
+            if i == row-1 and j == col-1:
+                return dist
+
+            for x, y in directions:
+                ni = i + x
+                nj = j + y
+
+                if (ni >= 0 and ni < row and nj >= 0 and nj < col
+                    and grid[ni][nj] == 0 and vis[ni][nj] == 0):
+
+                    vis[ni][nj] = 1
+                    q.append((ni, nj, dist+1))
+
+        return -1
+
+    def shortestPathBinaryMatrix(self, grid):
+        row = len(grid)
+        col = len(grid[0])
+
+        if grid[0][0] == 1 or grid[row-1][col-1] == 1:
+            return -1
+
+        vis = [[0 for _ in range(col)] for _ in range(row)]
+
+        return self.bfs(0, 0, vis, grid)
