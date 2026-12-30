@@ -1,0 +1,18 @@
+class Solution:
+    def kthDistinct(self, arr: list[str], k: int) -> str:
+        freq={}
+        
+        for i in arr:
+            freq[i]= freq.get(i,0)+1
+
+        cnt=0
+        for i in arr:
+            if freq[i] != 1:
+                continue
+            cnt+=1
+            
+            if cnt==k:
+                return i
+        return ""
+
+        
