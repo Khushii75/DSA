@@ -162,11 +162,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 128**
+**Total Solved: 129**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 35 |
+| Array | 36 |
 | String | 14 |
 | Linked-List | 3 |
 | Hash-Table | 1 |
@@ -222,6 +222,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220875%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222053%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220215%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/)
