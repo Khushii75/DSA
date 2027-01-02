@@ -1,0 +1,14 @@
+class Solution:
+    def secondHighest(self, s: str) -> int:
+        n=[]
+        for i in s:
+            if i.isdigit():
+                n.append(i)
+        if n:
+            n2=list(set(n))
+            n2.sort()
+        
+            if len(n2)>=2:
+                return int(n2[-2])
+        return -1
+        
