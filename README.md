@@ -162,14 +162,14 @@
 
 ## 📊 Progress
 
-**Total Solved: 129**
+**Total Solved: 130**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 36 |
 | String | 14 |
 | Linked-List | 3 |
-| Hash-Table | 1 |
+| Hash-Table | 2 |
 | Heap | 2 |
 | Tree | 1 |
 | Graph | 6 |
@@ -354,6 +354,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221496%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
 - [Path Crossing](https://leetcode.com/problems/path-crossing/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221796%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
+- [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/)
 
 ## Heap
 
